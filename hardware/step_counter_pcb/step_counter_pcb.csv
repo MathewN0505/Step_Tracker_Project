@@ -1,0 +1,23 @@
+Reference,Qty,Value,Footprint,Datasheet,MPN,Manufacturer
+"C1,C3,C4",3,10 uF,C1/C2:G-188_MUR,,GRM188R60J106ME84D,Murata Electronics
+C2,1,0.1 uF,C3:0402B104K250HI_NGC,,0402B104K250HI,Aillen
+"C5,C7",2,100nF,C5/C7/C8:CAP_CL05_SAM,,CL05B104KP5NNNC,Samsung Electro-Mechanics
+C6,1,10 uF,C6:CAP_LMK107BBJ106MALT_TAY,,LMK107BBJ106MALT,Taiyo Yuden
+C8,1,100 nF,C5/C7/C8:CAP_CL05_SAM,,CL05B104KP5NNNC,Samsung Electro-Mechanics
+C9,1,1uF,C9:CAP_GRM155R61A106ME11_MUR,,0402W105K100HI,Aillen
+D1,1,TPD2EUSB30,Package_TO_SOT_SMD:Texas_DRT-3,http://www.ti.com/lit/ds/symlink/tpd2eusb30a.pdf,TPD2EUSB30ADRTR,Texas instruments
+J1,1,Conn_01x02_Pin,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,,B2B-XH-A,JST Sales America
+J2,1,USB4216-03-A_REVA,USBC:GCT_USB4216-03-A_REVA,https://s3.amazonaws.com/snapeda/datasheet/USB4216-03-A_Global_Connector_Technology.pdf,USB4216-03-A,GCT
+L1,1,1.5 uH,L1:IND_LQH3NPN1R5MJRL,,LQH3NPN1R5MJRL,Murata Electronics
+"R1,R2",2,5.1 k,R1/R2:RC0402N_YAG,,RC0402FR-075K1L,YAGEO
+R3,1,10k,R3/R6:RES_RC_L_RC0402_YAG,,RC0402JR-0710KL,YAGEO
+"R4,R5",2,4.7k,R4/R5:RES_0402_YAG,,RC0402JR-074K7L,YAGEO
+R6,1,10K,R3/R6:RES_RC_L_RC0402_YAG,,RC0402JR-0710KL,YAGEO
+SW1,1,GPTS203211B,SW1:SWITCH_03211B,GPTS203211B,GPTS203211B,CW Industries
+"SW2,SW3",2,B3U-1100P-B,SW2/SW3:B3U-1100P-B_OMR,B3U-1100P-B,B3U-1100P-B,Aratas
+"TP1,TP2",2,TestPoint,TestPoint:TestPoint_Pad_1.0x1.0mm,,,
+U1,1,TPS63031DSK,Package_SON:WSON-10-1EP_2.5x2.5mm_P0.5mm_EP1.2x2mm,http://www.ti.com/lit/ds/symlink/tps63031.pdf,TPS63031DSKT,Texas Instruments
+U3,1,ESP32-C3-MINI-1,PCM_Espressif:ESP32-C3-MINI-1,https://www.espressif.com/sites/default/files/documentation/esp32-c3-mini-1_datasheet_en.pdf,ESP32-C3-MINI-1-N4X,Espressif Systems
+U4,1,LIS2DUX12,LIS:LGA-12_2.0X2.0X0.74_LIS2DUX12_STM,LIS2DUX12,LIS2DUX12TR,STMicroelectronics
+U5,1,AT24CS32-MAHM,Package_DFN_QFN:DFN-8-1EP_3x2mm_P0.5mm_EP1.3x1.5mm,http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8869-SEEPROM-AT24CS32-Datasheet.pdf,AT24CS32-MAHM-T,Microchip Technology
+U6,1,ER_OLEDM0.91_1x-I2C,Display:ER_OLEDM0.91_1x-I2C,https://www.buydisplay.com/download/manual/ER-OLEDM0.91-1_Datasheet.pdf,ER-OLEDM0.91-1,EastRising Technology Co. Limited

@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "2026-11-24_03-07-16") (type "KiCad") (uri "/Users/mathewnacev/Downloads/ul_TYPE-C16PIN/KiCADv6/2026-11-24_03-07-16.kicad_sym") (options "") (descr ""))
+	(lib (name "SW2/SW3") (type "KiCad") (uri "/Users/mathewnacev/Downloads/ul_B3U-1100P-B/KiCADv6/2026-11-25_00-34-44.kicad_sym") (options "") (descr ""))
+	(lib (name "SW1") (type "KiCad") (uri "/Users/mathewnacev/Downloads/ul_GPTS203211B/KiCADv6/2026-11-25_00-47-13.kicad_sym") (options "") (descr ""))
+	(lib (name "USBC") (type "KiCad") (uri "/Users/mathewnacev/Downloads/USB4216-03-A_REVA/USB4216-03-A_REVA.kicad_sym") (options "") (descr ""))
+)
