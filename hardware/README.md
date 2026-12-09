@@ -47,3 +47,8 @@ This block of the PCB contains the EEPROM (AT24C04). It is connected to the cont
 ## Display Block
 This block of the PCB contains the LCD (SSD1306B02). It is connected to the controller block via I2C, and is used to display the step count.
 
+## Miscellaneous Notes
+
+This PCB contains 3 M3 screw holes for mounting in a case. This PCB contains 28 components : 25 SMD and 3 THT components. 
+
+
